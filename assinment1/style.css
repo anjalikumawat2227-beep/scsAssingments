@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(to top left, purple, rgb(2, 2, 41), purple);
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+}
+
+.container {
+    width: 70%;
+    margin: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    column-gap: 40px;
+    row-gap: 10px;
+}
+
+.card-info {
+    width: 170px;
+    height: 70px;
+}
+
+& .title {
+    color: white;
+    font-weight: 500;
+    font-family: sans-serif;
+    position: absolute;
+    left: 17%;
+    top: 1%;
+}
+
+.card {
+    width: 200px;
+    height: 270px;
+    padding: 10px;
+    background-color: #744074;
+    border-radius: 13px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn {
+    border: 2px solid #c57bc6;
+    padding: 5px 26px;
+    border-radius: 15px;
+    margin: 10px 0 10px 27px;
+    background: transparent;
+    color: white;
+    font-weight: 700;
+}
+
+.name {
+    display: flex;
+    justify-content: space-between;
+    gap: 45px;
+    color: white;
+    font-size: 15x;
+    padding: 5px 0;
+
+}
+
+.like {
+    display: flex;
+    gap: 5px
+}
